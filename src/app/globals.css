@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::selection {
+    background-color: #e9573f;
+    color: #0b1420;
+  }
+
+  :focus-visible {
+    outline: 2px solid #d4a24c;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-fjord-800/60 backdrop-blur-md border border-fjord-600/60;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs tracking-[0.2em] uppercase text-gullhorisont;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-full bg-sunset px-5 py-2.5 text-sm font-semibold text-fjord-950 transition hover:bg-gullhorisont;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 rounded-full border border-fjord-600 px-5 py-2.5 text-sm font-medium text-granite-100 transition hover:border-gullhorisont hover:text-gullhorisont;
+  }
+
+  .chip {
+    @apply rounded-full border border-fjord-600 px-3 py-1 text-xs text-granite-300;
+  }
+
+  .chip-active {
+    @apply border-sunset bg-sunset/10 text-sunset;
+  }
+}
+
+/* Leaflet trenger disse for at kartet skal rendres riktig i Next.js */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: #101b2b;
+  border-radius: 1rem;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #101b2b;
+  color: #edeff2;
+  border-radius: 0.75rem;
+}
+
+.leaflet-popup-tip {
+  background: #101b2b;
+}
