@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { hentVaer } from '@/lib/weather';
 import { PRIORITERTE_STEDER } from '@/lib/locations';
 
-export const revalidate = 1800;
+export const dynamic = 'force-dynamic';
 
 export async function GET() {
   const resultater = await Promise.all(

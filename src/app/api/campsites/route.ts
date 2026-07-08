@@ -6,7 +6,7 @@ import { avstandKm, nermestAvstand } from '@/lib/geo';
 import { PRIORITERTE_STEDER } from '@/lib/locations';
 import { beregnScore } from '@/lib/score';
 
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 export async function GET() {
   const [campingRaw, poiRaw, strandRaw, ladere] = await Promise.all([

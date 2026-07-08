@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { hentSpisestederOgPuber, hentStrender, hentUtsiktspunkter } from '@/lib/overpass';
 import { tilPoi } from '@/lib/mappers';
 
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 export async function GET() {
   const [spisestederRaw, stranderRaw, utsiktRaw] = await Promise.all([

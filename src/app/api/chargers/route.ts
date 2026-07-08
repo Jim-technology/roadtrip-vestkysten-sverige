@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { hentLadestasjoner } from '@/lib/opencharge';
 
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 export async function GET() {
   const ladere = await hentLadestasjoner();
